@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alcancía Digital</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    
+    <header> 
+    <h1>Alcancía Digital</h1>
+    </header>
+
+  <main class="container">
+    <section>
+      <h2>Meter dinero</h2>
+      <div class="money-buttons" id="moneyButtons">
+        <button data-amount="1">$1</button>
+        <button data-amount="2">$2</button>
+        <button data-amount="5">$5</button>
+        <button data-amount="10">$10</button>
+        <button data-amount="20">$20</button>
+        <button data-amount="50">$50</button>
+        <button data-amount="100">$100</button>
+        <button data-amount="200">$200</button>
+        <button data-amount="500">$500</button>
+      </div>
+
+      <p id="saldo">Saldo actual: $0</p>
+      <p id="totalIngresado">Total ingresado históricamente: $0</p>
+    </section>
+
+    <section class="retiro-section">
+      <h2>Retirar dinero</h2>
+      <div class="retiro-box">
+        <input id="montoRetiro" type="number" placeholder="Cantidad a retirar" min="1" step="1" />
+        <button id="btnRetirar">Retirar</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Historial</h2>
+      <div id="historial">— No hay movimientos —</div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

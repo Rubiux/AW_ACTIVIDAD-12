@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+}
+
+header {
+  background-color: #1d3150;
+  color: white;
+  text-align: center;
+  padding: 1.5em;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #bbb;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.money-buttons button {
+    margin: 4px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background: #2196f3;
+    color: white;
+    border-radius: 6px;
+}
+
+.money-buttons button:hover {
+    background: #0b7dda;
+}
+
+#saldo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.retiro-box {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.retiro-box input {
+    flex: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.retiro-box button {
+    padding: 10px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#historial {
+    margin-top: 25px;
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+}
+
+.item {
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ahorro {
+    font-weight: 600;
+    color: #000;
+}
+
+.retiroItem {
+    font-weight: 600;
+    color: #000;
+}
